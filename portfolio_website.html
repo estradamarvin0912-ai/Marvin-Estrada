@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marvin Estrada | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #ece9e6, #ffffff);
+      color: #222;
+    }
+    header {
+      background: linear-gradient(135deg, #000428, #004e92);
+      color: white;
+      padding: 90px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 3.2rem; margin-bottom: 10px; }
+    header p { opacity: 0.9; font-size: 1.3rem; }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px;
+      background: #0a0a0a;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: #004e92;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      background: #ffffffd7;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+      backdrop-filter: blur(5px);
+      animation: fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      font-size: 2rem;
+      border-left: 6px solid #004e92;
+      padding-left: 12px;
+      margin-bottom: 25px;
+    }
+
+    .profile-pic {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 4px solid #004e92;
+    }
+
+    .skill-badges span {
+      display: inline-block;
+      background: #004e92;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 20px;
+      margin: 5px;
+      font-size: 0.9rem;
+    }
+
+    .timeline {
+      border-left: 3px solid #004e92;
+      margin-left: 20px;
+      padding-left: 20px;
+    }
+    .timeline-item {
+      margin-bottom: 25px;
+    }
+    .timeline-item h3 { margin: 0; }
+
+    .card {
+      background: #f9f9f9;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .download-btn {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #004e92;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      margin-top: 20px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .download-btn:hover {
+      background: #003b6d;
+    }
+
+    footer {
+      background: #000428;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="profile.jpg" alt="Profile Photo" class="profile-pic" />
+    <h1>Marvin N. Estrada</h1>
+    <p>Support Analyst | Customer Service Professional | Tech Solutions</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Extensive experience in delivering high-quality service and exceeding client expectations in fast-paced environments. Strong background in communication, technical troubleshooting, team coordination, and customer satisfaction.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-badges">
+      <span>Communication</span>
+      <span>Leadership</span>
+      <span>Problem Solving</span>
+      <span>Client Relations</span>
+      <span>Time Management</span>
+      <span>Zendesk</span>
+      <span>Freshdesk</span>
+      <span>Excel</span>
+      <span>MRI Property Tree</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project Title 1</h3>
+        <p>Short description of your project here.</p>
+      </div>
+      <div class="card">
+        <h3>Project Title 2</h3>
+        <p>Short description of your project here.</p>
+      </div>
+      <div class="card">
+        <h3>Project Title 3</h3>
+        <p>Short description of your project here.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience Timeline</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Support Analyst III – Thoughtfocus</h3>
+        <p><em>April 2024 – June 2025</em></p>
+        <p>Provided customer and technical support, trained clients, resolved escalations, and assisted with technical rollouts.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Customer Service Representative – Concentrix</h3>
+        <p><em>February 2022 – April 2024</em></p>
+        <p>Handled technical and billing concerns, ensured customer satisfaction, and offered troubleshooting solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: estradamarvin0912@gmail.com</p>
+    <p>Phone: +63 938 806 3842</p>
+    <a class="download-btn" href="MarvinEstradaResume.pdf" download>Download Resume</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Marvin Estrada. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
